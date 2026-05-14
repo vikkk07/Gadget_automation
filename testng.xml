@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="MakeMyTrip Suite">
+    <listeners>
+        <listener class-name="utils.ExtentReportManager"/>
+    </listeners>
+
+    <test name="TS01 - Cab Booking">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="tests.TS01_CabBooking"/>
+        </classes>
+    </test>
+
+    <test name="TS02 - Gift Card">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="tests.TS02_GiftCard"/>
+        </classes>
+    </test>
+
+    <test name="TS03 - Hotel Booking">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="tests.TS03_HotelBooking"/>
+        </classes>
+    </test>
+
+</suite>
